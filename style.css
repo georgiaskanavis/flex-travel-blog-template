@@ -1,0 +1,114 @@
+:root {
+  --primary: blue;
+  --secondary: skyblue;
+  --tertiary: orange;
+}
+
+body {
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+  /* shrinks content inside container to fit width (whenever margins or padding are added) - total width stays the same */
+}
+
+.container {
+  width: 80%;
+  margin: auto;
+}
+
+.flex-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+}
+
+/* global message */
+.global {
+  background: var(--secondary);
+  padding: 10px 0;
+}
+
+/* header section */
+header {
+  background: var(--primary);
+  color: white;
+  padding: 20px 0;
+}
+
+.logo {
+  width: 80px;
+  height: 80px;
+  background: white;
+  color: var(--primary);
+  font-weight: 900;
+  border-radius: 50%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo > div {
+  width: 70px;
+  height: 70px;
+
+  border: 2px dotted var(--primary);
+  border-radius: 50%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+header ul {
+  display: flex;
+  list-style: none;
+}
+
+header ul li a {
+  color: white;
+  padding-left: 10px;
+  font-size: 1.3rem;
+}
+
+header ul li:hover {
+  background: red;
+  transform: scale(1.5);
+}
+
+/* hero section */
+
+.hero {
+  height: 60vh;
+  background: url(./assets/img1.jpg) no-repeat center center;
+  background-size: cover;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-content {
+  background: rgba(83, 24, 24, 0.672);
+  width: 450px;
+  color: white;
+
+  padding: 32px;
+  text-align: center;
+  border-radius: 15px;
+}
+
+/* latest post section */
+
+/* recommendation section */
+
+/* subscription section */
+
+/* footer section */
