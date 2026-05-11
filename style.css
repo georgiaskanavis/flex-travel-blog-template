@@ -13,6 +13,8 @@ body {
   /* shrinks content inside container to fit width (whenever margins or padding are added) - total width stays the same */
 }
 
+/* new comment for git */
+
 .container {
   width: 80%;
   margin: auto;
