@@ -1,7 +1,8 @@
+/* GLOBAL CSS */
 :root {
-  --primary: blue;
+  --primary: rgba(219, 138, 181, 0.574);
   --secondary: skyblue;
-  --tertiary: orange;
+  --shadow: -5px 5px 10px 5px rgba(86, 86, 86, 0.483);
 }
 
 body {
@@ -10,107 +11,230 @@ body {
 
 * {
   box-sizing: border-box;
-  /* shrinks content inside container to fit width (whenever margins or padding are added) - total width stays the same */
 }
 
-/* new comment for git */
-
 .container {
+  /* any element using this class will only take up 80% vp width - the margin (auto) evenly distributes the leftover 20% of space around the elements/centers the element on the vp*/
   width: 80%;
   margin: auto;
 }
 
-.flex-between {
+.btnclass {
+  background: var(--secondary);
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  box-shadow: var(--shadow);
+  cursor: pointer;
+}
+
+/* global message/welcome section */
+.global {
+  background: var(--secondary);
+  padding: 10px 0px;
+}
+
+.global > div {
+  /* flexBox */
+  display: flex;
+  justify-content: space-between;
+  align-content: center;
+}
+
+/* header section/navbar */
+header {
+  background: var(--primary);
+  color: white;
+  /* increasing the height of the header */
+  padding: 10px 0px;
+  font-size: 20px;
+}
+
+header > div {
+  /* flexBox */
+  /* turning the first div of the header section (container div)into a flex item */
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 
-a {
-  text-decoration: none;
-  color: black;
-}
-
-/* global message */
-.global {
-  background: var(--secondary);
-  padding: 10px 0;
-}
-
-/* header section */
-header {
-  background: var(--primary);
-  color: white;
-  padding: 20px 0;
-}
-
+/* creating the logo */
 .logo {
-  width: 80px;
-  height: 80px;
   background: white;
   color: var(--primary);
-  font-weight: 900;
+
+  width: 80px;
+  height: 80px;
+  /* turning into circle */
   border-radius: 50%;
 
+  /* flexBox */
   display: flex;
   justify-content: center;
   align-items: center;
 }
 
 .logo > div {
+  border: 2px dotted var(--primary);
   width: 70px;
   height: 70px;
-
-  border: 2px dotted var(--primary);
+  /* turning into circle */
   border-radius: 50%;
 
+  /* flexBox */
   display: flex;
   justify-content: center;
   align-items: center;
 }
 
 header ul {
+  /* flexBox */
+  /* turns li items into inline elements so they follow one another on the x-axis */
   display: flex;
-  list-style: none;
+  /* removing the bullet points from the list */
+  list-style-type: none;
 }
 
-header ul li a {
-  color: white;
-  padding-left: 10px;
-  font-size: 1.3rem;
+header ul li {
+  /* spacing the li items away from one another */
+  margin-left: 1rem;
 }
 
 header ul li:hover {
-  background: red;
+  cursor: pointer;
+  background: orangered;
+  /* increase text size with hover without breaking UI/document uniformity */
   transform: scale(1.5);
 }
 
+header ul a {
+  /* removing default style from a tag */
+  text-decoration: none;
+  color: white;
+}
+
 /* hero section */
-
 .hero {
-  height: 60vh;
-  background: url(./assets/img1.jpg) no-repeat center center;
+  background: url(./assets/lake\ woodlands.jpg) no-repeat center;
   background-size: cover;
+  height: 60vh;
+  color: white;
 
+  /* flex */
   display: flex;
   justify-content: center;
   align-items: center;
 }
 
-.hero-content {
-  background: rgba(83, 24, 24, 0.672);
-  width: 450px;
+.heroContent {
+  width: 600px;
+  background: rgba(0, 0, 0, 0.42);
   color: white;
 
   padding: 32px;
+  border-radius: 10px;
+
+  /* flex */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   text-align: center;
-  border-radius: 15px;
+}
+
+.heroContent hr {
+  width: 100%;
 }
 
 /* latest post section */
+.latest {
+  background: url(./assets/backg2.jpg) no-repeat center;
+  background-size: cover;
+  /* filter: grayscale(0.3); */
 
-/* recommendation section */
+  padding: 2rem 0;
+}
 
-/* subscription section */
+.main {
+  display: flex;
+  gap: 1rem;
+}
 
-/* footer section */
+.articles {
+  width: 66%;
+}
+
+article {
+  /* flex */
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+
+  box-shadow: var(--shadow);
+  background: rgba(245, 222, 179, 0.262);
+  border-radius: 10px;
+  margin-bottom: 24px;
+  padding: 20px 16px;
+}
+
+article .sideIMG {
+  width: 550px;
+}
+
+article .btnclass {
+  float: right;
+}
+
+.sideLinks {
+  width: 34%;
+}
+
+.country {
+  background: rgba(255, 228, 73, 0.639);
+  padding: 16px;
+  border-radius: 10px;
+  margin-bottom: 32px;
+}
+
+.date {
+  background: rgba(34, 166, 227, 0.547);
+  padding: 16px;
+  border-radius: 10px;
+  margin-bottom: 32px;
+}
+
+/* recommendtion section */
+.cardList {
+  /* flex */
+  display: flex;
+  flex-wrap: wrap;
+
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.card {
+  width: 350px;
+  box-shadow: var(--shadow);
+  padding-bottom: 32px;
+  border-radius: 10px;
+
+  /* flex */
+  flex-grow: 1;
+}
+
+.card img {
+  border-radius: 10px 10px 0px 0px;
+}
+
+.card .btnclass {
+  width: 100%;
+}
+
+/* footer */
+footer {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 24px;
+  margin-top: 10px;
+}

@@ -4,6 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
+    <link rel="stylesheet" href="./style.css" />
+    <!-- fontawesome CDN -->
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
@@ -12,61 +14,226 @@
       referrerpolicy="no-referrer"
     />
 
-    <link rel="stylesheet" href="style.css" />
-
-    <title>Flex Travel Blog Template</title>
+    <title>Flex Travel Blog Challenge</title>
   </head>
 
   <body>
     <div class="wrapper">
-      <!-- global message -->
+      <!-- global message/welcome section -->
       <section class="global">
-        <div class="container flex-between">
-          <div>Welcome</div>
+        <div class="container">
+          <span>Welcome</span>
+
+          <!-- font awesome icons -->
           <div>
-            <a href="#">
-              <i class="fa-brands fa-instagram" style="color: purple"></i>
-            </a>
-            <a href="#">
-              <i class="fa-brands fa-linkedin-in" style="color: blue"></i>
-            </a>
-            <a href="#">
-              <i class="fa-brands fa-youtube" style="color: red"></i>
-            </a>
+            <!-- facebook link -->
+            <a href="" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+
+            <!-- instagram link -->
+            <a href="" target="_blank"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+
+            <!-- youtube link -->
+            <a href="" target="_blank"><i class="fa-brands fa-youtube"></i></a>
           </div>
         </div>
       </section>
 
-      <!-- header section -->
+      <!-- header section/navbar -->
       <header>
-        <div class="container flex-between">
+        <div class="container">
           <div class="logo">
-            <div>LoGo</div>
+            <div>Logo</div>
           </div>
-          <ul class="flex-between">
-            <li><a href="#">Home</a></li>
-            <li><a href="#">Contact</a></li>
-            <li><a href="#">About</a></li>
+          <ul>
+            <a href="" target="_blank"><li>Home</li></a>
+            <a href="" target="_blank"><li>Contact</li></a>
+            <a href="" target="_blank"><li>About</li></a>
           </ul>
         </div>
       </header>
 
       <!-- hero section -->
       <section class="hero">
-        <div class="hero-content">
-          <h1>Welcome to my Travel Blog</h1>
+        <div class="heroContent">
+          <h1>Welcome to My Travel Blog</h1>
           <hr />
-          <p>Your one stop getaway information platform.</p>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat,
+            dignissimos?
+          </p>
         </div>
       </section>
 
       <!-- latest post section -->
+      <section class="latest">
+        <div class="container">
+          <h2>Latest Posts</h2>
+          <hr />
+
+          <main class="main">
+            <div class="articles">
+              <article>
+                <div class="sideIMG">
+                  <img src="./assets/hills.jpg" alt="" width="100%" />
+                </div>
+                <div>
+                  <div class="title">
+                    Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                    Sapiente, officia?
+                  </div>
+                  <div>
+                    <i class="fa-solid fa-calendar"></i>
+                    <small>18-05-2026</small>
+                    <p>
+                      Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                      Architecto ex voluptates facere illum quos adipisci id
+                      nobis ipsam quae itaque!...
+                    </p>
+                    <button class="btnclass">Read More...</button>
+                  </div>
+                </div>
+              </article>
+              <article>
+                <div class="sideIMG">
+                  <img src="./assets/hills2.jpg" alt="" width="100%" />
+                </div>
+                <div>
+                  <div class="title">
+                    Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                    Sapiente, officia?
+                  </div>
+                  <div>
+                    <i class="fa-solid fa-calendar"></i>
+                    <small>18-05-2026</small>
+                    <p>
+                      Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                      Architecto ex voluptates facere illum quos adipisci id
+                      nobis ipsam quae itaque!...
+                    </p>
+                    <button class="btnclass">Read More...</button>
+                  </div>
+                </div>
+              </article>
+              <article>
+                <div class="sideIMG">
+                  <img src="./assets/hills3.jpg" alt="" width="100%" />
+                </div>
+                <div>
+                  <div class="title">
+                    Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                    Sapiente, officia?
+                  </div>
+                  <div>
+                    <i class="fa-solid fa-calendar"></i>
+                    <small>18-05-2026</small>
+                    <p>
+                      Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                      Architecto ex voluptates facere illum quos adipisci id
+                      nobis ipsam quae itaque!...
+                    </p>
+                    <button class="btnclass">Read More...</button>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <aside class="sideLinks">
+              <div class="country">
+                <h3>Read by Country</h3>
+                <ul>
+                  <li><a href="" target="_blank">Lorem</a></li>
+                  <li><a href="" target="_blank">Lorem, ipsum</a></li>
+                  <li><a href="" target="_blank">Lorem</a></li>
+                  <li><a href="" target="_blank">Lorem</a></li>
+                </ul>
+              </div>
+
+              <div class="date">
+                <h3>Read by Date</h3>
+                <ul>
+                  <li><a href="" target="_blank">2026</a></li>
+                  <li><a href="" target="_blank">2025</a></li>
+                  <li><a href="" target="_blank">2024</a></li>
+                  <li><a href="" target="_blank">2023</a></li>
+                  <li><a href="" target="_blank">2022</a></li>
+                  <li><a href="" target="_blank">2021</a></li>
+                  <li><a href="" target="_blank">2020</a></li>
+                </ul>
+              </div>
+            </aside>
+          </main>
+        </div>
+      </section>
 
       <!-- recommendation section -->
+      <section class="recommend">
+        <div class="container">
+          <h2>Recommendation Destination</h2>
+          <hr />
+          <div class="cardList">
+            <div class="card">
+              <img src="./assets/cabin.jpg" alt="" width="100%" />
+              <div class="container">
+                <h3>Lorem ipsum dolor sit amet.</h3>
+                <p>
+                  Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                  Quibusdam, rem...
+                </p>
+                <button class="btnclass">
+                  Explore <i class="fa-solid fa-arrow-right fa-shake"></i>
+                </button>
+              </div>
+            </div>
+            <div class="card">
+              <img src="./assets/lake hills.jpg" alt="" width="100%" />
+              <div class="container">
+                <h3>Lorem ipsum dolor sit amet.</h3>
+                <p>
+                  Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                  Quibusdam, rem...
+                </p>
+                <button class="btnclass">
+                  Explore <i class="fa-solid fa-arrow-right fa-shake"></i>
+                </button>
+              </div>
+            </div>
+            <div class="card">
+              <img src="./assets/hills2.jpg" alt="" width="100%" />
+              <div class="container">
+                <h3>Lorem ipsum dolor sit amet.</h3>
+                <p>
+                  Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                  Quibusdam, rem...
+                </p>
+                <button class="btnclass">
+                  Explore <i class="fa-solid fa-arrow-right fa-shake"></i>
+                </button>
+              </div>
+            </div>
+            <div class="card">
+              <img src="./assets/hills.jpg" alt="" width="100%" />
+              <div class="container">
+                <h3>Lorem ipsum dolor sit amet.</h3>
+                <p>
+                  Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                  Quibusdam, rem...
+                </p>
+                <button class="btnclass">
+                  Explore <i class="fa-solid fa-arrow-right fa-shake"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
       <!-- subscription section -->
+      <section class="subscribe"></section>
 
-      <!-- footer section -->
+      <!-- footer -->
+      <footer>&copy; 2026 Georgia Skanavis</footer>
     </div>
   </body>
 </html>
