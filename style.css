@@ -230,6 +230,24 @@ article .btnclass {
   width: 100%;
 }
 
+/* subscription section */
+.subscribe {
+  background: var(--secondary);
+  padding: 24px 0;
+  margin-top: 3rem;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.subscribe input {
+  line-height: 32px;
+  padding: 5px 10px;
+  border: 2px solid rgba(128, 128, 128, 0.421);
+  border-radius: 5px;
+}
+
 /* footer */
 footer {
   background: black;
